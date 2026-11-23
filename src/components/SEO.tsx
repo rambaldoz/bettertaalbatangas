@@ -64,7 +64,7 @@ export default function SEO({
     document.querySelectorAll('[data-static-seo]').forEach(el => el.remove());
   }, []);
 
-  const defaultTitle = `${t('seo.defaultTitle')} | ${siteName}`;
+  const defaultTitle = `${t('seo.defaultTitle', { defaultValue: 'Taal, Batangas Services, Hotlines, Offices Guide, History and Culture.' })} | ${siteName}`;
   const defaultDescription = isFil
     ? t('seo.defaultDescription')
     : import.meta.env.VITE_SITE_DESCRIPTION || t('seo.defaultDescription');

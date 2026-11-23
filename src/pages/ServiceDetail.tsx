@@ -135,7 +135,10 @@ function ServicePage({ service }: { service: Service }) {
   return (
     <main className="flex-grow">
       <SEO
-        title={t('seo.serviceTitle', { service: title })}
+        title={t('seo.serviceTitle', {
+          service: title,
+          defaultValue: '{{service}} in Taal, Batangas',
+        })}
         description={c.isFil ? c.serviceSummary(service) : service.description}
         breadcrumbs={[
           { name: t('servicesPage.home'), path: '/' },

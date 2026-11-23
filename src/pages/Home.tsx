@@ -13,8 +13,14 @@ const Home: React.FC = () => {
   return (
     <>
       <SEO
-        title={t('seo.homeTitle')}
-        description={t('seo.homeDescription')}
+        title={t('seo.homeTitle', {
+          defaultValue:
+            'Taal, Batangas Services, Hotlines, Offices Guide, History and Culture.',
+        })}
+        description={t('seo.homeDescription', {
+          defaultValue:
+            'Taal, Batangas government services made simple: requirements and steps, emergency hotlines, municipal offices and officials. A volunteer-run community portal.',
+        })}
         keywords={t('seo.homeKeywords')}
       />
       <main className="flex-grow">
